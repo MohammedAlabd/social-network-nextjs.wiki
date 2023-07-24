@@ -6,7 +6,7 @@ Team work from **9am** to **12pm** in **IST** time.
 
 ## Communication
 
-Team using **Discord** for communication. We are available on [https://discord.com/channels/1127166325228314747/1127166325723254804].
+Team using **Discord** for communication. We are available on [Discord ](https://discord.com/channels/1127166325228314747/1127166325723254804).
 
 ## Important Meetings
 
