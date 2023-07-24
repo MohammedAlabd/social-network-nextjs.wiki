@@ -6,3 +6,5 @@ This folder is for storing any design document that you will create while develo
 | Document                                  | Details                                                   | Status                     |
 | ----------------------------------------- | --------------------------------------------------------- | -------------------------- |
 | [Design Document Template](./template.md) | A template for documenting design for a technical problem | <WIP/Implemented/Archived> |
+
+
