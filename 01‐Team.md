@@ -4,7 +4,7 @@
 
 | Role               | Name   | Email   |
 | ------------------ | ------ | ------- |
-| Software Architect | Mohammed | Email] |
+| Software Architect | Mohammed | mu96abd@gmail.com |
 | Developer          | Isaa | [Email] |
 | Developer          | Saah | [Email] |
 | Developer          | Aya | [Email] |
